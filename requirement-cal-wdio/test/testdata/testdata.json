@@ -1,0 +1,12 @@
+{
+  "validUser": {
+    "currentAge": "40",
+    "retirementAge": "68",
+    "income": "100000"
+  },
+  "invalidUser": {
+    "currentAge": "10",
+    "retirementAge": "5",
+    "income": "abc"
+  }
+}
